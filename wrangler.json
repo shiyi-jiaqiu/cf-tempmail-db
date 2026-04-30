@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "cf-tempmail-db",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "18b6e222-6ae6-4d02-8d93-90c118a71856",
+			"database_name": "cf-tempmail-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
